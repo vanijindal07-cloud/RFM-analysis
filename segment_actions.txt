@@ -1,0 +1,20 @@
+
+Champions:
+- Give special discounts
+- Offer loyalty rewards
+- Early access to new products
+
+Loyal Customers:
+- Upsell premium products
+- Provide membership offers
+- Send personalized deals
+
+At Risk Customers:
+- Send reminder emails
+- Offer discounts to return
+- Ask for feedback
+
+Others:
+- Run advertisements
+- Give general offers
+- Improve engagement
